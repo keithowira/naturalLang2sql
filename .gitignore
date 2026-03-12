@@ -1,0 +1,50 @@
+.env
+
+gcloudKeys/
+
+
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS files
+.DS_Store
+
+# Build outputs
+dist/
+build/
+
+# Coverage
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
+
+# Credentials / keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Service account keys
+service-account.json
+gcp-key.json
+credentials.json
+
+# Redis dump
+dump.rdb
+
+# Local config
+config/local.js
+config/dev.js
+
